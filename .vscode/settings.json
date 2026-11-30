@@ -1,3 +1,4 @@
 {
-    "dbt.dbtMajorVersion": "v2"
+    "dbt.dbtMajorVersion": "v2",
+    "python.terminal.useEnvFile": true
 }

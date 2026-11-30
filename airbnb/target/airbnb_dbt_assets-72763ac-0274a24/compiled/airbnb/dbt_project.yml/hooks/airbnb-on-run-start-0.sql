@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS DBT_DEV.audit_log ( model_name STRING, run_time TIMESTAMP ) 

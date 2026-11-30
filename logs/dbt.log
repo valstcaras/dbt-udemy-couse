@@ -64,3 +64,30 @@ https://docs.getdbt.com/docs/configure-your-profile
 [0m09:40:52.073164 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022246E5C050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022246CA4DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022245B17570>]}
 [0m09:40:52.073462 [debug] [MainThread]: Flushing usage events
 [0m09:40:52.614464 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:14:13.821712 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AA2C8DF620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AA2DD43ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AA2DD43890>]}
+
+
+============================== 10:14:13.827065 | ce89cc0e-299f-4a41-b4d8-d030e84cddd5 ==============================
+[0m10:14:13.827065 [info ] [MainThread]: Running with dbt=1.11.7
+[0m10:14:13.827706 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\ValeriaCaras\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init airstats', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m10:14:13.868620 [debug] [MainThread]: Starter project path: C:\Users\ValeriaCaras\dbt-udemy-couse\.venv\Lib\site-packages\dbt\include\starter_project
+[0m10:14:13.912825 [info ] [MainThread]: 
+Your new dbt project "airstats" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m10:14:13.913232 [info ] [MainThread]: Setting up your profile.
+[0m10:14:29.411017 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m10:14:29.411616 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m10:14:29.412076 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)

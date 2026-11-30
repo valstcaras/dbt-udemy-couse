@@ -1,0 +1,66 @@
+models:
+    - name: silver_airports
+      description: This table contains the cleansed airports data from Airstats.      
+      columns:
+          - name: airport_ident
+            description: The unique identifier for each airport.
+            data_tests:
+              - not_null
+              - unique
+          - name: airport_type
+            data_tests:
+            - accepted_values:
+                 arguments:
+                   values: ['closed',
+                           'heliport',
+                           'small_airport',
+                           'medium_airport', 
+                           'large_airport',
+                           'balloonport',
+                           'seaplane_base']
+          - name: airport_lat
+            description: "Latitude coordinate in decimal degrees"
+            data_tests:
+              - dbt_expectations.expect_column_values_to_be_between:
+                  arguments:
+                    min_value: -90
+                    max_value: 90
+          - name: airport_long
+            description: "Longitude coordinate in decimal degrees"
+            data_tests:
+              - dbt_expectations.expect_column_values_to_be_between:
+                  arguments:
+                    min_value: -180
+                    max_value: 180
+            
+    - name: silver_airport_comments
+      description: This table contains the cleansed airport comments data from Airstats.   
+      columns:
+          - name: comment_id
+            description: The unique identifier for each airport comment.
+            data_tests:
+              - not_null
+              - unique
+          - name: airport_ident
+            data_tests:
+              - not_null
+              - relationships:
+                 arguments:
+                   to: ref('silver_airports')
+                   field: airport_ident
+                 config:
+                   severity: warn
+    - name: silver_airport_runways
+      description: This table contains the cleansed airport runways data from Airstats.  
+      columns:
+          - name: runway_id
+            description: The unique identifier for each airport runway.
+            data_tests:
+              - not_null
+              - unique
+              - relationships:
+                 arguments:
+                   to: ref('silver_airports')
+                   field: airport_ident
+                 config:
+                   severity: warn
