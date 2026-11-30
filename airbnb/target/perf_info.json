@@ -1,0 +1,64 @@
+{
+    "path_count": 368,
+    "parsed_path_count": 1,
+    "static_analysis_path_count": 0,
+    "static_analysis_parsed_path_count": 0,
+    "is_partial_parse_enabled": true,
+    "is_static_analysis_enabled": true,
+    "read_files_elapsed": 0.24511409999104217,
+    "load_macros_elapsed": 0.0014375000027939677,
+    "parse_project_elapsed": 0.5902721000020392,
+    "patch_sources_elapsed": 4.700000863522291e-05,
+    "process_manifest_elapsed": 0.0011616000265348703,
+    "load_all_elapsed": 1.8271429000014905,
+    "projects": [
+        {
+            "project_name": "airbnb",
+            "elapsed": 0.5893316999718081,
+            "parsers": [
+                {
+                    "parser": "seed",
+                    "elapsed": 0.5893109999888111,
+                    "parsed_path_count": 1
+                }
+            ],
+            "parsed_path_count": 1
+        },
+        {
+            "project_name": "dbt_snowflake",
+            "elapsed": 0,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "dbt",
+            "elapsed": 0,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "codegen",
+            "elapsed": 0,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "dbt_date",
+            "elapsed": 0,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "dbt_expectations",
+            "elapsed": 0,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "dbt_utils",
+            "elapsed": 0,
+            "parsers": [],
+            "parsed_path_count": 0
+        }
+    ]
+}
